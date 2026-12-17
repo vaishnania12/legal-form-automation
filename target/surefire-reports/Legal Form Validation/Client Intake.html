@@ -1,0 +1,140 @@
+<html>
+<head>
+<title>TestNG:  Client Intake</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Client Intake</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>12/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Dec 16 12:14:18 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>38 seconds (38943 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.sample.lawfirm.tests.FormValidationTest.validateCsvCases()'><b>validateCsvCases</b><br>Test class: com.sample.lawfirm.tests.FormValidationTest<br>Parameters: FV008, Priya, priya@example.com, 9876543210, Corporate, Need advice on a commercial contract., false, consent:Please provide your consent before submitting.</td>
+<td></td>
+<td>1</td>
+<td>com.sample.lawfirm.tests.FormValidationTest@4fe767f3</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.FormValidationTest.validateCsvCases()'><b>validateCsvCases</b><br>Test class: com.sample.lawfirm.tests.FormValidationTest<br>Parameters: FV001, Priya Sharma, priya@example.com, 9876543210, Corporate, Need advice on a commercial contract., true, NONE</td>
+<td></td>
+<td>1</td>
+<td>com.sample.lawfirm.tests.FormValidationTest@4fe767f3</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.FormValidationTest.validateCsvCases()'><b>validateCsvCases</b><br>Test class: com.sample.lawfirm.tests.FormValidationTest<br>Parameters: FV004, Priya, not-an-email, 9876543210, Corporate, Need advice on a commercial contract., true, email:Please enter a valid email address.</td>
+<td></td>
+<td>1</td>
+<td>com.sample.lawfirm.tests.FormValidationTest@4fe767f3</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.AccessibilityTest.invalidStateHasAriaDescription()'><b>invalidStateHasAriaDescription</b><br>Test class: com.sample.lawfirm.tests.AccessibilityTest</td>
+<td></td>
+<td>0</td>
+<td>com.sample.lawfirm.tests.AccessibilityTest@3c9d0b9d</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.FormValidationTest.validateCsvCases()'><b>validateCsvCases</b><br>Test class: com.sample.lawfirm.tests.FormValidationTest<br>Parameters: FV002, A, priya@example.com, 9876543210, Corporate, Need advice on a commercial contract., true, fullName:Please enter a name between 2 and 60 characters.</td>
+<td></td>
+<td>1</td>
+<td>com.sample.lawfirm.tests.FormValidationTest@4fe767f3</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.AccessibilityTest.controlsHaveLabelsAndKeyboardOrder()'><b>controlsHaveLabelsAndKeyboardOrder</b><br>Test class: com.sample.lawfirm.tests.AccessibilityTest</td>
+<td></td>
+<td>0</td>
+<td>com.sample.lawfirm.tests.AccessibilityTest@3c9d0b9d</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.FormValidationTest.validateCsvCases()'><b>validateCsvCases</b><br>Test class: com.sample.lawfirm.tests.FormValidationTest<br>Parameters: FV005, Priya, priya@example.com, 12345, Corporate, Need advice on a commercial contract., true, phone:Please enter a 10-digit phone number.</td>
+<td></td>
+<td>1</td>
+<td>com.sample.lawfirm.tests.FormValidationTest@4fe767f3</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.FormValidationTest.validateCsvCases()'><b>validateCsvCases</b><br>Test class: com.sample.lawfirm.tests.FormValidationTest<br>Parameters: FV003, ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHI, priya@example.com, 9876543210, Corporate, Need advice on a commercial contract., true, fullName:Please enter a name between 2 and 60 characters.</td>
+<td></td>
+<td>1</td>
+<td>com.sample.lawfirm.tests.FormValidationTest@4fe767f3</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.FormValidationTest.validateCsvCases()'><b>validateCsvCases</b><br>Test class: com.sample.lawfirm.tests.FormValidationTest<br>Parameters: FV009, , priya@example.com, 9876543210, Corporate, Need advice on a commercial contract., true, fullName:Please enter a name between 2 and 60 characters.</td>
+<td></td>
+<td>1</td>
+<td>com.sample.lawfirm.tests.FormValidationTest@4fe767f3</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.FormValidationTest.validFormSubmits()'><b>validFormSubmits</b><br>Test class: com.sample.lawfirm.tests.FormValidationTest</td>
+<td></td>
+<td>2</td>
+<td>com.sample.lawfirm.tests.FormValidationTest@4fe767f3</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.FormValidationTest.validateCsvCases()'><b>validateCsvCases</b><br>Test class: com.sample.lawfirm.tests.FormValidationTest<br>Parameters: FV006, Priya, priya@example.com, 9876543210, , Need advice on a commercial contract., true, matterType:Please select a matter type.</td>
+<td></td>
+<td>1</td>
+<td>com.sample.lawfirm.tests.FormValidationTest@4fe767f3</td></tr>
+<tr>
+<td title='com.sample.lawfirm.tests.FormValidationTest.validateCsvCases()'><b>validateCsvCases</b><br>Test class: com.sample.lawfirm.tests.FormValidationTest<br>Parameters: FV007, Priya, priya@example.com, 9876543210, Corporate, Short, true, summary:Please enter a summary between 10 and 1000 characters.</td>
+<td></td>
+<td>1</td>
+<td>com.sample.lawfirm.tests.FormValidationTest@4fe767f3</td></tr>
+</table><p>
+</body>
+</html>

@@ -1,0 +1,1 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd"><suite name="Legal Form Validation"><test name="Client Intake"><classes><class name="com.sample.lawfirm.tests.FormValidationTest"/><class name="com.sample.lawfirm.tests.AccessibilityTest"/></classes></test></suite>

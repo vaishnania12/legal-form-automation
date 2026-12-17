@@ -1,0 +1,5 @@
+com\sample\lawfirm\tests\AccessibilityTest.class
+com\sample\lawfirm\tests\FormValidationTest.class
+com\sample\lawfirm\base\BaseTest.class
+com\sample\lawfirm\data\CsvDataProvider.class
+com\sample\lawfirm\listeners\ExtentTestListener.class

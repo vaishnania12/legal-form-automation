@@ -1,0 +1,10 @@
+caseId,fullName,email,phone,matter,summary,consent,expectedError
+FV001,Priya Sharma,priya@example.com,9876543210,Corporate,Need advice on a commercial contract.,true,NONE
+FV002,A,priya@example.com,9876543210,Corporate,Need advice on a commercial contract.,true,fullName:Please enter a name between 2 and 60 characters.
+FV003,ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHI,priya@example.com,9876543210,Corporate,Need advice on a commercial contract.,true,fullName:Please enter a name between 2 and 60 characters.
+FV004,Priya,not-an-email,9876543210,Corporate,Need advice on a commercial contract.,true,email:Please enter a valid email address.
+FV005,Priya,priya@example.com,12345,Corporate,Need advice on a commercial contract.,true,phone:Please enter a 10-digit phone number.
+FV006,Priya,priya@example.com,9876543210,,Need advice on a commercial contract.,true,matterType:Please select a matter type.
+FV007,Priya,priya@example.com,9876543210,Corporate,Short,true,summary:Please enter a summary between 10 and 1000 characters.
+FV008,Priya,priya@example.com,9876543210,Corporate,Need advice on a commercial contract.,false,consent:Please provide your consent before submitting.
+FV009,,priya@example.com,9876543210,Corporate,Need advice on a commercial contract.,true,fullName:Please enter a name between 2 and 60 characters.
